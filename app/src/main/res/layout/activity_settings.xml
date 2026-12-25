@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F5EFE6">
+
+    <!-- Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingLeft="16dp"
+        android:paddingRight="16dp">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="SETTINGS"
+            android:textColor="#8C7E70"
+            android:textSize="11sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/btnSetDone"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:paddingLeft="12dp"
+            android:text="DONE"
+            android:textColor="#2C2520"
+            android:textSize="11sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#DFD5C7" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:paddingLeft="16dp"
+        android:paddingRight="16dp"
+        android:paddingTop="12dp"
+        android:paddingBottom="16dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Ping Interval -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="PING INTERVAL" android:textColor="#8C7E70" android:textSize="10sp" android:textStyle="bold" android:layout_marginBottom="5dp" />
+            <LinearLayout android:layout_width="match_parent" android:layout_height="34dp" android:orientation="horizontal" android:layout_marginBottom="12dp">
+                <TextView android:id="@+id/btnInt30" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:gravity="center" android:text="Every 30 min" android:textSize="11.5sp" android:textStyle="bold" android:layout_marginRight="6dp" />
+                <TextView android:id="@+id/btnInt60" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:gravity="center" android:text="Every 60 min" android:textSize="11.5sp" android:textStyle="bold" />
+            </LinearLayout>
+
+            <!-- Auto-Sleep Mode -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="AUTO-SLEEP MODE (IF UNANSWERED)" android:textColor="#8C7E70" android:textSize="10sp" android:textStyle="bold" android:layout_marginBottom="5dp" />
+            <LinearLayout android:layout_width="match_parent" android:layout_height="34dp" android:orientation="horizontal" android:layout_marginBottom="12dp">
+                <TextView android:id="@+id/btnSleepOn" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:gravity="center" android:text="On" android:textSize="11.5sp" android:textStyle="bold" android:layout_marginRight="6dp" />
+                <TextView android:id="@+id/btnSleepOff" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:gravity="center" android:text="Off (Manual Only)" android:textSize="11.5sp" android:textStyle="bold" />
+            </LinearLayout>
+
+            <!-- Auto-Sleep Hours -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="AUTO-SLEEP HOURS" android:textColor="#8C7E70" android:textSize="10sp" android:textStyle="bold" android:layout_marginBottom="5dp" />
+            <LinearLayout android:id="@+id/sleepHoursRow" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:layout_marginBottom="12dp">
+                <LinearLayout android:id="@+id/boxSleepStart" android:layout_width="0dp" android:layout_height="36dp" android:layout_weight="1" android:orientation="horizontal" android:gravity="center_vertical" android:paddingLeft="8dp" android:paddingRight="8dp" android:layout_marginRight="8dp">
+                    <TextView android:id="@+id/btnStartMinus" android:layout_width="24dp" android:layout_height="24dp" android:gravity="center" android:text="−" android:textSize="14sp" android:textStyle="bold" />
+                    <TextView android:id="@+id/tvSleepStart" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:text="From 00:00" android:textSize="11.5sp" android:textStyle="bold" android:textColor="#2C2520" />
+                    <TextView android:id="@+id/btnStartPlus" android:layout_width="24dp" android:layout_height="24dp" android:gravity="center" android:text="+" android:textSize="14sp" android:textStyle="bold" />
+                </LinearLayout>
+                <LinearLayout android:id="@+id/boxSleepEnd" android:layout_width="0dp" android:layout_height="36dp" android:layout_weight="1" android:orientation="horizontal" android:gravity="center_vertical" android:paddingLeft="8dp" android:paddingRight="8dp">
+                    <TextView android:id="@+id/btnEndMinus" android:layout_width="24dp" android:layout_height="24dp" android:gravity="center" android:text="−" android:textSize="14sp" android:textStyle="bold" />
+                    <TextView android:id="@+id/tvSleepEnd" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:text="To 07:00" android:textSize="11.5sp" android:textStyle="bold" android:textColor="#2C2520" />
+                    <TextView android:id="@+id/btnEndPlus" android:layout_width="24dp" android:layout_height="24dp" android:gravity="center" android:text="+" android:textSize="14sp" android:textStyle="bold" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Auto-Sleep Timeout -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="AUTO-SLEEP TIMEOUT" android:textColor="#8C7E70" android:textSize="10sp" android:textStyle="bold" android:layout_marginBottom="5dp" />
+            <LinearLayout android:layout_width="match_parent" android:layout_height="34dp" android:orientation="horizontal" android:layout_marginBottom="12dp">
+                <TextView android:id="@+id/btnTo5" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:gravity="center" android:text="5 min" android:textSize="11.5sp" android:textStyle="bold" android:layout_marginRight="6dp" />
+                <TextView android:id="@+id/btnTo10" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:gravity="center" android:text="10 min" android:textSize="11.5sp" android:textStyle="bold" android:layout_marginRight="6dp" />
+                <TextView android:id="@+id/btnTo15" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:gravity="center" android:text="15 min" android:textSize="11.5sp" android:textStyle="bold" />
+            </LinearLayout>
+
+            <!-- Night Notification Sound -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="NIGHT NOTIFICATION" android:textColor="#8C7E70" android:textSize="10sp" android:textStyle="bold" android:layout_marginBottom="5dp" />
+            <LinearLayout android:layout_width="match_parent" android:layout_height="34dp" android:orientation="horizontal" android:layout_marginBottom="12dp">
+                <TextView android:id="@+id/btnNightSilent" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:gravity="center" android:text="Silent (Visual)" android:textSize="11.5sp" android:textStyle="bold" android:layout_marginRight="6dp" />
+                <TextView android:id="@+id/btnNightNormal" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:gravity="center" android:text="Sound + Vibrate" android:textSize="11.5sp" android:textStyle="bold" />
+            </LinearLayout>
+
+            <!-- Actions: Test Ping + Export -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="36dp" android:orientation="horizontal">
+                <TextView android:id="@+id/btnTestPing" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:gravity="center" android:text="Test Ping Now" android:textSize="11.5sp" android:textStyle="bold" android:layout_marginRight="6dp" />
+                <TextView android:id="@+id/btnExportNow" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:gravity="center" android:text="Export JSON" android:textSize="11.5sp" android:textStyle="bold" />
+            </LinearLayout>
+
+        </LinearLayout>
+    </ScrollView>
+
+</LinearLayout>

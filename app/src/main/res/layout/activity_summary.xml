@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F5EFE6">
+
+    <!-- Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="44dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingLeft="16dp"
+        android:paddingRight="16dp"
+        android:background="#F5EFE6">
+
+        <TextView
+            android:id="@+id/tvSumDate"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="DEC 25 SUMMARY"
+            android:textColor="#8C7E70"
+            android:textSize="11sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/btnPrevDay"
+            android:layout_width="32dp"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:text="‹"
+            android:textColor="#2C2520"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/btnNextDay"
+            android:layout_width="32dp"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:text="›"
+            android:textColor="#2C2520"
+            android:textSize="18sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/btnSumBack"
+            android:layout_width="wrap_content"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:paddingLeft="10dp"
+            android:text="← NOTEBOOK"
+            android:textColor="#2C2520"
+            android:textSize="11sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+
+    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#DFD5C7" />
+
+    <!-- Auto-computed totals -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:paddingLeft="16dp"
+        android:paddingRight="16dp"
+        android:paddingTop="10dp"
+        android:paddingBottom="10dp">
+
+        <TextView android:id="@+id/tvTotSleep" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:text="Sleep 0h" android:textColor="#6E6257" android:textSize="11.5sp" android:textStyle="bold" />
+        <TextView android:id="@+id/tvTotFocus" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:text="Focus 0h" android:textColor="#2C2520" android:textSize="11.5sp" android:textStyle="bold" />
+        <TextView android:id="@+id/tvTotMove" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="center" android:text="Move 0h" android:textColor="#2C2520" android:textSize="11.5sp" android:textStyle="bold" />
+        <TextView android:id="@+id/tvTotLife" android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:gravity="right" android:text="Life 0h" android:textColor="#2C2520" android:textSize="11.5sp" android:textStyle="bold" />
+    </LinearLayout>
+
+    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#DFD5C7" />
+
+    <!-- Filter Pills -->
+    <LinearLayout
+        android:id="@+id/filterBar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:paddingLeft="16dp"
+        android:paddingRight="16dp"
+        android:paddingTop="8dp"
+        android:paddingBottom="8dp">
+
+        <TextView android:id="@+id/fAll" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="ALL" android:textSize="10sp" android:textStyle="bold" android:paddingLeft="9dp" android:paddingRight="9dp" android:paddingTop="4dp" android:paddingBottom="4dp" android:layout_marginRight="6dp" />
+        <TextView android:id="@+id/fFocus" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="FOCUS" android:textSize="10sp" android:textStyle="bold" android:paddingLeft="9dp" android:paddingRight="9dp" android:paddingTop="4dp" android:paddingBottom="4dp" android:layout_marginRight="6dp" />
+        <TextView android:id="@+id/fMove" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="MOVE" android:textSize="10sp" android:textStyle="bold" android:paddingLeft="9dp" android:paddingRight="9dp" android:paddingTop="4dp" android:paddingBottom="4dp" android:layout_marginRight="6dp" />
+        <TextView android:id="@+id/fLife" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="LIFE" android:textSize="10sp" android:textStyle="bold" android:paddingLeft="9dp" android:paddingRight="9dp" android:paddingTop="4dp" android:paddingBottom="4dp" android:layout_marginRight="6dp" />
+        <TextView android:id="@+id/fSleep" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="SLEEP" android:textSize="10sp" android:textStyle="bold" android:paddingLeft="9dp" android:paddingRight="9dp" android:paddingTop="4dp" android:paddingBottom="4dp" />
+    </LinearLayout>
+
+    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="#E5DEC9" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:paddingLeft="16dp"
+        android:paddingRight="16dp"
+        android:paddingTop="10dp"
+        android:paddingBottom="14dp">
+
+        <LinearLayout
+            android:id="@+id/sumContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical" />
+    </ScrollView>
+
+</LinearLayout>
